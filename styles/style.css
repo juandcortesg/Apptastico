@@ -1,0 +1,505 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+/*Primera parte*/
+
+body {  
+    line-height: 1.6;
+    color: #555;
+    background: #fff;
+}
+
+.header {
+    background: #48585e;
+    color: #fff;
+    width: auto;
+}
+
+.headerp {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding: 35px 0;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.menu ul {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+    opacity: 0.7;
+    align-items: center;
+    cursor: pointer;
+}
+
+.menuno {
+    background: #000;
+    padding: 5px 15px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.3s;
+    border-style: groove;
+}
+
+.headers {
+    width: 90%;
+    display: flex;
+    align-items: center;
+    gap: 10%;
+    margin-left: 120px;
+}
+
+.imgcel img {
+    width: 430px;
+}
+
+.conhers {
+    width: 550px;
+}
+
+.conhers h2 {
+    font-size: 58px;
+    color: #fff;
+    margin-bottom: 5px;
+}
+
+.pritex {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #fff;
+    opacity: 0.7;
+}
+
+.segtex {
+    font-size: 19px;
+    color: #dce2e9;
+    margin-bottom: 25px;
+    opacity: 0.4;
+}
+
+.butfinh {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.butfinh button {
+    background: #2a8dd4;
+    color: #fff;
+    border: none;
+    padding: 10px 35px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 20px;    
+    transition: background 0.3s;
+}
+
+.butfinh button:hover {
+    background: #1c6fa9;
+}
+
+.butfinh a {
+    color: #fff;
+    font-size: 18px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/*Segunda parte*/
+
+.simgs {
+    background: #f4f4f4;
+    border-top: 1px solid #e5e5e5;
+    border-bottom: 1px solid #e5e5e5;
+    padding: 20px 0;
+}
+
+.cinimg {
+    display: flex;
+    justify-content: center;
+    gap: 130px;
+    flex-wrap: wrap;
+}
+
+.cinimg img {
+    max-height: 40px;
+    opacity: 0.6;
+    transition: opacity 0.3s;
+    cursor: pointer;
+}
+
+.cinimg img:hover {
+    opacity: 1;
+}
+
+/*Tercera parte*/
+
+.trpar {
+    display: flex;
+    flex-wrap: wrap;
+    width: auto;
+    margin: 90px auto;  
+    justify-content: space-around;
+    text-align: center;
+}
+
+.trepa {
+    width: 30%;
+}
+
+.trepa img {
+    margin-bottom: 20px;
+}
+
+    .trepa h2 {
+    font-size: 23px;
+    margin-bottom: 10px;
+    color: #333;
+    opacity: 0.7;
+}
+
+.trepa p {
+    font-size: 17px;
+    color: #777;
+    margin-bottom: 40px;
+    opacity: 0.5;
+}
+
+.trepa button {
+    background: #2a8dd4;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.trepa button:hover {
+    background: #1c6fa9;
+}
+
+/*Cuarta parte*/
+
+.cuartx {
+    width: auto;
+    padding: 35px 100px;
+}
+
+.cuprix {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.cuprix h2 {
+    font-size: 25px;
+    color: #333;
+}
+
+.cujunx {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.cujunx img {
+    width: 250px;
+    transition: transform 0.3s;
+}
+
+/*Quinga parte*/    
+
+.quinpar {
+    background-color: white;
+    width: auto;
+    padding: 60px 100px;
+    display: flex;
+    gap: 60px;
+}
+
+.quinparuno {
+    width: 50%;
+}
+
+.quinpardos {
+    width: 50%;
+}
+
+.quinprimg {
+    margin-bottom: 20px;
+}
+
+.quinprimg h2 {
+    font-size: 25px;
+    color: #333;
+}
+
+.quindob {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.quindob img {
+    width: 150px;
+}
+
+.quindob h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.quindob p {
+    font-size: 15px;
+    color: #777;
+}
+
+.quindob a {
+    font-size: 15px;
+    color: #4d00b1;
+    text-decoration: none;
+}
+
+.quiulbo {
+    font-size: 13px;
+    text-decoration: none;
+    color: #2a8dd4;
+}
+
+.quitri {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+.quitri p {
+    font-size: 15px;
+}
+
+.quitri a {
+    color: #2a8dd4;
+    text-decoration: none;
+}
+
+/*Sexta parte*/
+
+footer {
+    background: #fff;
+    border-top: 1px solid #ddd;
+    padding: 20px;
+    text-align: center;
+    font-size: 12px;
+    color: #888;
+    display: flex;
+    gap: 25%;
+    justify-content: space-around;
+}
+
+footer p {
+    font-size: 15px;
+}
+
+.seximg {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.seximg img {
+    width: 30px;
+    opacity: 0.7;
+    transition: opacity 0.3s;
+    cursor: pointer;
+}
+
+
+@media (max-width: 1279px) {
+    .headers {
+        width: 90%;
+        gap: 5%;
+        margin-left: 30px;
+    }
+
+    .imgcel img {
+        width: 390px;
+    }
+
+    .conhers  {
+        margin-bottom: 30px;
+    }
+
+    .cinimg {
+        gap: 90px;
+    }
+
+    .cuartx {
+        padding: 35px 100px;
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        max-width: 900px;
+    }
+
+
+    .quinpar {
+        padding: 60px 50px;
+        flex-wrap: wrap;
+    }
+
+    .quinparuno {
+        width: 1000px;
+    }
+    
+    .quindob img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+@media (max-width: 920px) {
+    .headers {
+        width: 91%;
+        gap: 5%;
+        margin-left: 30px;
+    }
+
+    .imgcel img {
+        width: 300px;
+    }
+
+    .butfinh a {
+        gap: 25px;
+    }
+
+    .cinimg {
+        gap: 90px;
+    }
+
+
+    .cinimg  {
+    gap: 80px;
+    }
+
+    .cinimg img {
+    max-height: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .headerp {
+        justify-content: center;
+    }
+
+    .headers {
+        flex-wrap: wrap-reverse;
+    }
+
+    .imgcel {
+        margin-left: 75px; 
+    }
+
+    .imgcel img {
+        width: 250px;
+    }
+
+
+    .cinimg {
+        gap: 50px;
+    }
+
+    .cinimg img {
+        max-height: 45px;
+    }
+
+
+    .trpar {
+        flex-direction: column;
+        width: auto;
+        align-items: center;
+    }
+
+    .trepa {
+        width: 350px;
+        margin-bottom: 100px;
+    }
+
+
+    .quindob img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .menu ul {
+        gap: 30px;
+    }
+
+    .headers {
+        margin: 15px;
+    }
+
+    .imgcel {
+        margin-left: 60px; 
+    }
+
+    .imgcel img {
+        width: 200px;
+    }
+
+
+    .cinimg {
+        gap: 40px;
+    }
+
+    .cinimg img {
+        max-height: 40px;
+    }
+
+
+    .cuartx {
+        padding: 35px 70px;
+        max-width: 900px;
+    }
+
+    .cujunx img {
+        width: 200px;
+    }
+
+
+    .quindob {
+        flex-wrap: wrap;
+    }
+
+    .quindob img {
+        width: 150px;
+        height: 150px;
+    }
+
+
+    footer {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+    .seximg img {
+        width: 40px;
+    }
+}
